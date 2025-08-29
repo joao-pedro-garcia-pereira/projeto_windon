@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        * {
+            margin: 0;
+            background-color: aqua;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center
+            
+        }
+
+        #sla {
+            font-family: monospace;
+            font-style: italic;
+        }
+
+        .bo {
+            background-color: aliceblue;
+            transition: 1s;
+            border: 2px solid black;
+            border-radius: 5px;
+
+        }
+
+        .bo:hover {
+            background-color: black;
+            color: white;
+
+        }
+        #vamos {
+            height: 180px;
+            width: 98,2%;
+            border: 5px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="vamos">
+    <h1>Windon atividades</h1>
+    <p></p>
+    <button class="bo" onclick="mostrarDetalhes()">Mostrar detalhes</button>
+    <button class="bo" onclick="atualizarDetalhes()">Atualizar Detalhes</button>
+    <div id="sla"></div>
+    </div>
+    <script>
+        let valor = 0;
+        function mostrarDetalhes() {
+            valor++;
+
+            if (valor == 1) {
+                document.getElementById("sla").innerHTML = "Posição de rolagem horizontal: "
+                    + window.innerWidth + "<br>Posição de rolagem vertical: " + window.innerHeight + " <br>Largura interna da janela: " + window.innerWidth
+                    + "<br> Altura interna da janela: " + window.innerHeight;
+            }
+            
+        }
+
+        function atualizarDetalhes() {
+          document.getElementById("sla").innerHTML = "Posição de rolagem horizontal: "
+                    + window.innerWidth + "<br>Posição de rolagem vertical: " + window.innerHeight + " <br>Largura interna da janela: " + window.innerWidth
+                    + "<br> Altura interna da janela: " + window.innerHeight;
+        }
+    </script>
+</body>
+
+</html>
